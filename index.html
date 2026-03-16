@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Online Notice Board</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* Title */
+h1{
+    color:red;
+    margin-top:50px;
+    letter-spacing:2px;
+}
+
+/* Notice board container */
+.board{
+    width:80%;
+    max-width:900px;
+    margin:30px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+/* Notice cards */
+.notice{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    border-radius:15px;
+    padding:20px;
+    color:white;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    transition:transform 0.3s, box-shadow 0.3s;
+}
+
+.notice:hover{
+    transform:translateY(-5px);
+    box-shadow:0 12px 25px rgba(0,0,0,0.35);
+}
+
+.notice h3{
+    margin-top:0;
+}
+
+.date{
+    font-size:12px;
+    opacity:0.8;
+    margin-top:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>📌 Online Notice Board</h1>
+
+<div class="board">
+
+<div class="notice">
+<h2>Exam Schedule</h2>
+<h3><p>Second semester exams will start from 23 April. Check timetable on portal.</p></h3>
+<div class="date">Posted: 15 March</div>
+</div>
+
+<div class="notice">
+<h2>Holiday Notice</h2>
+<h3><p>College will remain closed on 20 May due to festival.</p></h3>
+<div class="date">Posted: 14 March</div>
+</div>
+
+<div class="notice">
+<h2>Workshop</h2>
+<h3><p>Web Development workshop will be held in Computer Lab No. 128.</p></h3>
+<div class="date">Posted: 13 March</div>
+</div>
+
+<div class="notice">
+<h2>Assignment Submission</h2>
+<h3><p>Submit HTML practical assignment before 28 March.</p></h3>
+<div class="date">Posted: 12 March</div>
+</div>
+
+</div>
+
+</body>
+</html>
